@@ -193,7 +193,7 @@
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
             gap: 20px;
-            max-width: 1000px; /* Lebar diperbesar untuk menampung lebih banyak menu */
+            max-width: 1000px;
             width: 100%;
         }
 
@@ -310,7 +310,35 @@
             .nav-links a { font-size: 18px; padding: 12px 30px; width: 200px; justify-content: center; border: 1px solid #e2e8f0; }
             .floating-show-btn { right: 15px; padding: 8px 16px; font-size: 12px; }
             
-            .menu-grid { grid-template-columns: 1fr; max-width: 300px; }
+            /* PERBAIKAN: Tampilan Grid 2 Kolom untuk Mobile */
+            .menu-grid { 
+                grid-template-columns: repeat(2, 1fr); /* Memaksa 2 kolom */
+                gap: 15px; /* Jarak antar kartu lebih rapat */
+                max-width: 100%;
+                padding: 0 10px;
+            }
+
+            /* Penyesuaian Ukuran Kartu Mobile agar rapi */
+            .menu-card {
+                padding: 20px 10px; /* Padding lebih kecil */
+                min-height: 130px; /* Tinggi minimal agar seragam */
+                justify-content: center;
+            }
+
+            .menu-icon {
+                width: 50px; /* Ikon lebih kecil sedikit */
+                height: 50px;
+                margin-bottom: 10px;
+            }
+
+            .menu-icon svg {
+                width: 24px;
+                height: 24px;
+            }
+
+            .menu-title {
+                font-size: 14px; /* Font judul lebih kecil */
+            }
         }
     </style>
 </head>
@@ -453,7 +481,7 @@
         <iframe 
             id="frame-absen"
             class="app-frame"
-            data-src="https://script.google.com/macros/s/AKfycbz2sy7cY-nW_tYYaSPQHMgFGXbVz0QXEYEbXYgDxl718d95jUo6s4HTwvLlY_5aeaHU/exec?embedded=true" 
+            data-src="https://script.google.com/macros/s/AKfycbyhaJGRBIoewvxW8TEBzH8rubWQq8ng-02MUEM9iaKIPn1cYg4ds_OsMRA4q-CSFeuz/exec?embedded=true" 
             allow="geolocation; camera; microphone; fullscreen; payment; accelerometer; gyroscope; magnetometer; picture-in-picture; display-capture"
             allowfullscreen
             referrerpolicy="no-referrer-when-downgrade">
